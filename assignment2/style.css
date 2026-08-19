@@ -1,0 +1,165 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(135deg, #1e3c72, #2a9d8f);
+}
+
+.container {
+    width: 1000px;
+    height: 520px;
+
+    display: flex;
+
+    border-radius: 8px;
+    overflow: hidden;
+
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25);
+}
+
+.left {
+    width: 55%;
+
+    background-color: #2a9d8f;
+    color: white;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 50px;
+}
+
+.left h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.left p {
+    font-size: 18px;
+    line-height: 1.6;
+
+    max-width: 500px;
+    margin-bottom: 20px;
+}
+
+.right {
+    width: 45%;
+
+    background-color: white;
+
+    padding: 35px 70px;
+}
+
+.right h2 {
+    text-align: center;
+
+    font-size: 38px;
+
+    margin-bottom: 18px;
+
+    color: #111;
+}
+
+.required {
+    font-size: 13px;
+    color: #777;
+
+    margin-bottom: 10px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+input,
+textarea {
+    width: 100%;
+
+    border: none;
+    outline: none;
+
+    background-color: #eeeeee;
+
+    padding: 14px 18px;
+
+    margin-bottom: 14px;
+
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+input {
+    height: 48px;
+}
+
+textarea {
+    height: 90px;
+
+    resize: none;
+}
+
+input:focus,
+textarea:focus {
+    background-color: #e3f2ef;
+
+    border: 1px solid #2a9d8f;
+}
+
+button {
+    width: 200px;
+    height: 40px;
+
+    margin: 0 auto;
+
+    border: none;
+    border-radius: 30px;
+
+    background-color: #1e3c72;
+    color: white;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #16305c;
+}
+
+@media (max-width: 800px) {
+
+    .container {
+        width: 90%;
+        height: auto;
+
+        flex-direction: column;
+    }
+
+    .left,
+    .right {
+        width: 100%;
+    }
+
+    .left {
+        padding: 40px 25px;
+    }
+
+    .right {
+        padding: 40px 30px;
+    }
+}
